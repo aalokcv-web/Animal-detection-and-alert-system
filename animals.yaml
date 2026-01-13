@@ -1,0 +1,23 @@
+train: /content/drive/MyDrive/yolo/Dataset/images/train
+val: /content/drive/MyDrive/yolo/Dataset/images/val
+nc: 18                           # number of classes
+
+names: ['Brown bear',
+ 'Bull',
+ 'Cheetah',
+ 'Crocodile',
+ 'Deer',
+ 'Eagle',
+ 'Elephant',
+ 'Fox',
+ 'Hippopotamus',
+ 'Jaguar',
+ 'Leopard',
+ 'Lion',
+ 'Monkey',
+ 'Owl',
+ 'Pig',
+ 'Rhinoceros',
+ 'Snake',
+ 'Tiger'
+ ]   
